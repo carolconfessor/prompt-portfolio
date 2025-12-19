@@ -1,0 +1,15 @@
+.section {
+  padding: var(--section-padding-y) 0;
+}
+
+.backgroundDefault {
+  background-color: var(--color-background);
+}
+
+.backgroundAlt {
+  background-color: var(--color-background-alt);
+}
+
+.backgroundDark {
+  background-color: var(--color-dark);
+}

@@ -1,0 +1,100 @@
+.typography {
+  margin: 0;
+}
+
+/* Variants */
+.h1 {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.h2 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.h3 {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.h4 {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.body {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.bodyLarge {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.small {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.caption {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Colors */
+.colorDefault {
+  color: var(--color-text);
+}
+
+.colorMuted {
+  color: var(--color-text-light);
+}
+
+.colorPrimary {
+  color: var(--color-primary);
+}
+
+.colorInverse {
+  color: var(--color-white);
+}
+
+/* Alignment */
+.alignLeft {
+  text-align: left;
+}
+
+.alignCenter {
+  text-align: center;
+}
+
+.alignRight {
+  text-align: right;
+}
+
+@media (max-width: 767px) {
+  .h1 {
+    font-size: 36px;
+  }
+
+  .h2 {
+    font-size: 28px;
+  }
+
+  .h3 {
+    font-size: 20px;
+  }
+}
