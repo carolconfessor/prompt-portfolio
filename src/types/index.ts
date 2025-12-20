@@ -33,6 +33,18 @@ export interface NewsletterFormData {
   email: string;
 }
 
+// Blog types
+export interface BlogPost {
+  id: string;
+  title: string;
+  excerpt?: string;
+  date: string;
+  slug: string;
+  author?: string;
+  category?: string;
+  readTime?: string;
+}
+
 // Button variants
 export type ButtonVariant = 'primary' | 'secondary' | 'outline';
 export type ButtonSize = 'small' | 'medium' | 'large';

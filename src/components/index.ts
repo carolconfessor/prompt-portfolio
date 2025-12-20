@@ -2,7 +2,7 @@
 export * from './ui';
 
 // Layout Components
-export * from './layout';
+export * from '../containers';
 
 // Feature Components
-export * from './features';
+export * from '../containers/sections';
