@@ -1,0 +1,66 @@
+{
+  "common": {
+    "loading": "Loading posts...",
+    "error": "We couldn’t load the posts right now.",
+    "metadata": {
+      "title": "Confessorando | Thoughtful digital experiences",
+      "description": "A modern portfolio experience with a thoughtful blend of design, writing, and technology."
+    },
+    "actions": {
+      "learnMore": "Learn more"
+    }
+  },
+  "nav": {
+    "language": "Lang",
+    "brand": "Confessorando",
+    "tagline": "Experience",
+    "about": "About",
+    "blog": "Blog",
+    "portfolio": "Portfolio",
+    "community": "Community",
+    "contact": "Contact"
+  },
+  "home": {
+    "badge": "Welcome to the journey",
+    "eyebrow": "// The journey",
+    "heroTitle": "Welcome to",
+    "heroHighlight": "The Journey",
+    "heroDescription": "About poetry, logic, and coffee. This space exists to appreciate the beauty of life and the future that awaits us.",
+    "primaryCta": "View projects",
+    "secondaryCta": "Send a message",
+    "projects": {
+      "eyebrow": "// projects",
+      "title": "Selected work",
+      "items": {
+        "design": "Design",
+        "writing": "Writing",
+        "interface": "Interface",
+        "community": "Community"
+      },
+      "description": "Selected projects focused on experience, storytelling, and innovation."
+    },
+    "profileImageAlt": "Portrait of the creative behind Confessorando",
+    "insights": {
+      "eyebrow": "Insights recently shared",
+      "title": "Recent insights"
+    }
+  },
+  "about": {
+    "title": "About",
+    "description": "This structure was built as a foundation for a scalable product with clear responsibilities and modern libraries."
+  },
+  "contact": {
+    "title": "Contact",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "submit": "Send",
+      "validation": {
+        "name": "Please share your name.",
+        "email": "Please enter a valid email address.",
+        "message": "Please write a message with at least 10 characters."
+      }
+    }
+  }
+}

@@ -1,15 +1,19 @@
 import { NavLink, Outlet } from 'react-router-dom'
-import { Cloud, Sparkles } from 'lucide-react'
+import { Cloud } from 'lucide-react'
+import { useTranslation } from 'react-i18next'
 import { ROUTES } from '@/constants/routes'
-
-const links = [
-  { to: ROUTES.about, label: 'About' },
-  { to: ROUTES.blog, label: 'Blog' },
-  { to: ROUTES.portfolio, label: 'Portfolio' },
-  { to: ROUTES.community, label: 'Community' },
-]
+import { LanguageSwitcher } from '@/components/LanguageSwitcher'
 
 export function AppLayout() {
+  const { t } = useTranslation()
+
+  const links = [
+    { to: ROUTES.about, label: t('nav.about') },
+    { to: ROUTES.blog, label: t('nav.blog') },
+    { to: ROUTES.portfolio, label: t('nav.portfolio') },
+    { to: ROUTES.community, label: t('nav.community') },
+  ]
+
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100">
       <div className="pointer-events-none fixed inset-x-0 top-0 h-40 bg-[radial-gradient(circle_at_top,_rgba(56,189,248,0.14),_transparent_25%)] opacity-80" />
@@ -22,23 +26,26 @@ export function AppLayout() {
               <Cloud className="h-5 w-5" />
             </span>
             <div>
-              <p className="text-lg font-semibold tracking-tight text-white">Confessorando</p>
-              <p className="text-xs uppercase tracking-[0.35em] text-slate-500">Experiência</p>
+              <p className="text-lg font-semibold tracking-tight text-white">{t('nav.brand')}</p>
+              <p className="text-xs uppercase tracking-[0.35em] text-slate-500">{t('nav.tagline')}</p>
             </div>
           </div>
-          <nav className="hidden items-center gap-4 md:flex">
-            {links.map(({ to, label }) => (
-              <NavLink
-                key={to}
-                to={to}
-                className={({ isActive }) =>
-                  `text-sm font-medium transition ${isActive ? 'text-cyan-300' : 'text-slate-300 hover:text-cyan-200'}`
-                }
-              >
-                {label}
-              </NavLink>
-            ))}
-          </nav>
+          <div className="flex items-center gap-3">
+            <nav className="hidden items-center gap-4 md:flex">
+              {links.map(({ to, label }) => (
+                <NavLink
+                  key={to}
+                  to={to}
+                  className={({ isActive }) =>
+                    `text-sm font-medium transition ${isActive ? 'text-cyan-300' : 'text-slate-300 hover:text-cyan-200'}`
+                  }
+                >
+                  {label}
+                </NavLink>
+              ))}
+            </nav>
+            <LanguageSwitcher />
+          </div>
         </div>
       </header>
 

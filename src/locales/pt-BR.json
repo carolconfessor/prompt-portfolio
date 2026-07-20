@@ -1,0 +1,66 @@
+{
+  "common": {
+    "loading": "Carregando posts...",
+    "error": "Não foi possível carregar os posts no momento.",
+    "metadata": {
+      "title": "Confessorando | Experiências digitais com propósito",
+      "description": "Uma experiência de portfólio moderna, com um equilíbrio cuidadoso entre design, escrita e tecnologia."
+    },
+    "actions": {
+      "learnMore": "Leia mais"
+    }
+  },
+  "nav": {
+    "language": "Idioma",
+    "brand": "Confessorando",
+    "tagline": "Experiência",
+    "about": "Sobre",
+    "blog": "Blog",
+    "portfolio": "Portfólio",
+    "community": "Comunidade",
+    "contact": "Contato"
+  },
+  "home": {
+    "badge": "Bem-vindo ao futuro",
+    "eyebrow": "// bem-vindo ao futuro",
+    "heroTitle": "Bem-vindo a",
+    "heroHighlight": "A Viagem",
+    "heroDescription": "Sobre poesia, lógica e café. Este espaço foi criado para apreciar a beleza da vida e o futuro que nos espera.",
+    "primaryCta": "Ver projetos",
+    "secondaryCta": "Enviar mensagem",
+    "projects": {
+      "eyebrow": "// projetos",
+      "title": "Trabalhos selecionados",
+      "items": {
+        "design": "Design",
+        "writing": "Escrita",
+        "interface": "Interface",
+        "community": "Comunidade"
+      },
+      "description": "Projetos selecionados com foco em experiência, storytelling e inovação."
+    },
+    "profileImageAlt": "Retrato da pessoa por trás do Confessorando",
+    "insights": {
+      "eyebrow": "Insights recentes",
+      "title": "Insights recentes"
+    }
+  },
+  "about": {
+    "title": "Sobre",
+    "description": "Essa estrutura foi montada como base para um projeto escalável, com responsabilidades bem separadas e bibliotecas modernas."
+  },
+  "contact": {
+    "title": "Contato",
+    "form": {
+      "name": "Nome",
+      "email": "E-mail",
+      "message": "Mensagem",
+      "submit": "Enviar",
+      "validation": {
+        "name": "Informe seu nome.",
+        "email": "Informe um endereço de e-mail válido.",
+        "message": "Escreva uma mensagem com pelo menos 10 caracteres."
+      }
+    }
+  }
+}
