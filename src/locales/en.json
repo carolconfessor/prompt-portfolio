@@ -26,15 +26,15 @@
     "heroTitle": "Welcome to",
     "heroHighlight": "The Journey",
     "heroDescription": "About poetry, logic, and coffee. This space exists to appreciate the beauty of life and the future that awaits us.",
-    "primaryCta": "View projects",
+    "primaryCta": "View portfolio",
     "secondaryCta": "Send a message",
     "projects": {
-      "eyebrow": "// projects",
+      "eyebrow": "// projects overview",
       "title": "Selected work",
       "items": {
-        "design": "Design",
-        "writing": "Writing",
-        "interface": "Interface",
+        "design": "Research & AI",
+        "writing": "Software Engineering",
+        "interface": "Writing",
         "community": "Community"
       },
       "description": "Selected projects focused on experience, storytelling, and innovation."
@@ -42,7 +42,7 @@
     "profileImageAlt": "Portrait of the creative behind Confessorando",
     "insights": {
       "eyebrow": "Insights recently shared",
-      "title": "Recent insights"
+      "title": "Recent posts"
     }
   },
   "about": {

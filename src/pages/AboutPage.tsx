@@ -1,12 +1,42 @@
-import { useTranslation } from 'react-i18next'
+import { AboutHero } from '@/components/about/AboutHero';
+import { ExperienceTimeline } from '@/components/about/ExperienceTimeline';
+import { CareerProgress } from '@/components/about/CareerProgress';
+import { SkillsGrid } from '@/components/about/SkillsGrid';
+import { EducationTimeline } from '@/components/about/EducationTimeline';
+import { ProfessionalValues } from '@/components/about/ProfessionalValues';
+import { StatsSection } from '@/components/about/StatsSection';
+import { Achievements } from '@/components/about/Achievements';
+import { CallToAction } from '@/components/about/CallToAction';
 
 export function AboutPage() {
-  const { t } = useTranslation()
-
   return (
-    <section className="rounded-2xl border border-slate-800 bg-slate-900 p-8">
-      <h1 className="text-3xl font-semibold">{t('about.title')}</h1>
-      <p className="mt-4 max-w-2xl text-slate-400">{t('about.description')}</p>
-    </section>
-  )
+    <main className="min-h-screen">
+      {/* Hero Section */}
+      <AboutHero />
+
+      {/* Professional Experience Timeline */}
+      <ExperienceTimeline />
+
+      {/* Career Evolution */}
+      <CareerProgress />
+
+      {/* Skills & Technologies */}
+      <SkillsGrid />
+
+      {/* Professional Values */}
+      <ProfessionalValues />
+
+      {/* Statistics */}
+      <StatsSection />
+
+      {/* Education */}
+      <EducationTimeline />
+
+      {/* Achievements */}
+      <Achievements />
+
+      {/* Call to Action */}
+      <CallToAction />
+    </main>
+  );
 }
