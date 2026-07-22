@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import { Card, CardContent } from '@/components/ui/card';
 import { ArrowRight } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 interface CareerStage {
   title: string;
@@ -10,33 +11,35 @@ interface CareerStage {
 
 const CAREER_PROGRESSION: CareerStage[] = [
   {
-    title: 'Web Developer Trainee',
+    title: 'about.career.stages.0.title',
     year: '2018',
-    description: 'Started career at Anatel',
+    description: 'about.career.stages.0.description',
   },
   {
-    title: 'Frontend Developer',
+    title: 'about.career.stages.1.title',
     year: '2019',
-    description: 'Scaling to complex web applications',
+    description: 'about.career.stages.1.description',
   },
   {
-    title: 'Mobile Developer',
+    title: 'about.career.stages.2.title',
     year: '2020',
-    description: 'Expanding to React Native ecosystem',
+    description: 'about.career.stages.2.description',
   },
   {
-    title: 'Full Stack Developer',
+    title: 'about.career.stages.3.title',
     year: '2022',
-    description: 'Working across frontend and backend',
+    description: 'about.career.stages.3.description',
   },
   {
-    title: 'AI Engineer',
+    title: 'about.career.stages.4.title',
     year: '2025',
-    description: 'Shipping AI-driven solutions to production',
+    description: 'about.career.stages.4.description',
   },
 ];
 
 export const CareerProgress = () => {
+  const { t } = useTranslation();
+
   return (
     <section className="py-20 sm:py-32 bg-gradient-to-br from-slate-50 to-slate-100 dark:from-slate-900 dark:to-slate-800">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -48,10 +51,10 @@ export const CareerProgress = () => {
           className="mb-16"
         >
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900 dark:text-white mb-4">
-            Career Evolution
+            {t('about.career.title')}
           </h2>
           <p className="text-lg text-slate-600 dark:text-slate-400">
-            A continuous journey of growth and learning
+            {t('about.career.description')}
           </p>
         </motion.div>
 
@@ -77,10 +80,10 @@ export const CareerProgress = () => {
                         </p>
                       )}
                       <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-                        {stage.title}
+                        {t(stage.title)}
                       </h3>
                       <p className="text-sm text-slate-600 dark:text-slate-400">
-                        {stage.description}
+                        {t(stage.description)}
                       </p>
                     </div>
                   </CardContent>
@@ -116,10 +119,10 @@ export const CareerProgress = () => {
                       </p>
                     )}
                     <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-                      {stage.title}
+                      {t(stage.title)}
                     </h3>
                     <p className="text-sm text-slate-600 dark:text-slate-400">
-                      {stage.description}
+                      {t(stage.description)}
                     </p>
                   </div>
 

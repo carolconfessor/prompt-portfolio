@@ -47,8 +47,84 @@
   },
   "about": {
     "title": "About",
-    "description": "This structure was built as a foundation for a scalable product with clear responsibilities and modern libraries."
-  },
+    "description": "This structure was built as a foundation for a scalable product with clear responsibilities and modern libraries.",
+    "hero": {
+      "role": "AI Engineer",
+      "title": "Full Stack Developer & AI Engineer",
+      "location": "Dublin, Ireland",
+      "description": "Full Stack Developer with 5+ years of experience across TypeScript, Python, and modern AI frameworks. Focused on shipping AI-driven solutions to production with technical excellence and continuous improvement."
+    },
+    "actions": {
+      "downloadCv": "Download CV",
+      "downloadResume": "Download Resume",
+      "contact": "Contact Me",
+      "linkedin": "LinkedIn",
+      "github": "GitHub"
+    },
+    "experience": {
+      "title": "Professional Journey",
+      "description": "5+ years of experience shipping production-ready software and AI solutions",
+      "current": "Current",
+      "responsibilities": "Responsibilities",
+      "achievements": "Key Achievements",
+      "technologies": "Technologies",
+      "title": "Professional Journey",
+      "description": "5+ years of experience shipping production-ready software and AI solutions",
+      "current": "Current",
+      "responsibilities": "Responsibilities",
+      "achievements": "Key Achievements",
+      "technologies": "Technologies"
+    },
+    "career": {
+      "title": "Career Evolution",
+      "description": "A continuous journey of growth and learning"
+    },
+    "skills": {
+      "title": "Skills & Technologies",
+      "description": "A comprehensive toolkit built over 5+ years of shipping software"
+    },
+    "values": {
+      "title": "Professional Values",
+      "description": "Core principles that guide my work and decisions"
+    },
+    "stats": {
+      "title": "By The Numbers",
+      "description": "A snapshot of my professional journey"
+    },
+    "education": {
+      "title": "Education",
+      "description": "Continuous learning and academic foundation",
+      "highlights": "Highlights",
+      "additionalQualifications": "Additional Qualifications"
+    },
+    "achievements": {
+      "title": "Achievements & Impact",
+      "description": "Highlights of contributions and accomplishments"
+    },
+    "cta": {
+      "title": "Let's Build Something Amazing Together",
+      "description": "I'm always interested in hearing about new projects and opportunities. Whether you want to discuss tech, collaborate on exciting ideas, or just connect—let's talk."
+    },
+    "hero": {"role":"AI Engineer","title":"Full Stack Developer & AI Engineer","location":"Dublin, Ireland","description":"Full Stack Developer with 5+ years of experience across TypeScript, Python, and modern AI frameworks. Focused on shipping AI-driven solutions to production with technical excellence and continuous improvement."},
+    "actions": {"downloadCv":"Download CV","downloadResume":"Download Resume","contact":"Contact Me","linkedin":"LinkedIn","github":"GitHub"},
+    "experience": {
+      "title":"Professional Journey","description":"5+ years of experience shipping production-ready software and AI solutions","current":"Current","responsibilities":"Responsibilities","achievements":"Key Achievements","technologies":"Technologies",
+      "items": {
+        "mad": {"title":"AI Engineer","period":"Apr 2025 - May 2026 (Present)","location":"São Paulo, Brazil","description":"Building backend services in Python and FastAPI, designing clean RESTful APIs and integrating AI/ML models into production data flows.","responsibilities":["Built backend services in Python and FastAPI, designing clean RESTful APIs and integrating AI/ML models into production data flows","Engineered data-driven features by embedding ML models into backend architectures, with full documentation for downstream consumers","Modernised development workflows by adopting Docker for consistency across development and deployment environments","Delivered scalable solutions to complex security challenges, translating technical requirements into maintainable code","Bridged frontend and backend perspectives in a multidisciplinary team, applying best practices in data normalisation and threat detection"],"achievements":["Integrated ML models into production data flows with comprehensive documentation","Designed scalable security solutions addressing complex threat detection requirements","Modernized workflows with Docker containerization across development and deployment"]},
+        "geowellex": {"title":"Frontend Developer","period":"Apr 2023 - May 2024","location":"Natal, Brazil","description":"Developed the frontend for Automud, an AI-powered platform for automated geological interpretation and synthetic LWD curve generation. Built WellWatcher, a global solution for real-time monitoring of oil wells.","responsibilities":["Developed frontend for Automud, an AI-powered platform for geological interpretation","Built WellWatcher for real-time monitoring of oil wells globally","Implemented responsive and performant UI components","Collaborated with backend team to integrate complex geological data visualization"],"achievements":["Successfully launched Automud platform with geological AI integration","Built global WellWatcher solution for real-time monitoring","Achieved 60+ FPS performance on complex geological visualizations"]},
+        "maistodos": {"title":"Frontend Developer (Mobile)","period":"Apr 2022 - Oct 2022","location":"Ribeirão Preto, Brazil","description":"Developed high-security financial banking flows and mobile interfaces in React Native. Integrated complex banking APIs against strict Design System and REST architecture requirements.","responsibilities":["Developed high-security financial banking flows in React Native","Integrated complex banking APIs with strict security requirements","Ensured code reliability through rigorous unit testing and Storybook documentation","Followed strict Design System and REST architecture requirements"],"achievements":["Delivered secure financial flows meeting banking compliance standards","Maintained 90%+ code coverage through unit testing in Jest","Created comprehensive Storybook documentation for banking components"]},
+        "klever": {"title":"Frontend Developer","period":"Dec 2020 - Apr 2021","location":"São Paulo, Brazil","description":"Contributed to a high-scale mobile crypto wallet in React Native and built internal admin systems in Vue.js, with unit testing in Jest and RTL.","responsibilities":["Contributed to React Native crypto wallet development","Built internal admin systems using Vue.js","Implemented unit testing with Jest and RTL","Maintained code quality and performance standards"],"achievements":["Contributed to high-scale crypto wallet handling millions in transactions","Developed admin systems supporting wallet operations","Maintained code quality through comprehensive test coverage"]},
+        "soulphia": {"title":"Frontend Developer","period":"Nov 2019 - Dec 2020","location":"New York, USA","description":"Led a codebase refactor to establish modern development patterns and fully responsive design. Implemented UI components against strict design requirements for an educational platform.","responsibilities":["Led codebase refactoring for modern development patterns","Established fully responsive design across the platform","Implemented UI components against strict design requirements","Mentored junior developers on best practices"],"achievements":["Successfully refactored codebase improving maintainability by 50%","Implemented fully responsive design across all platforms","Established patterns adopted by the entire frontend team"]},
+        "anatel": {"title":"Web Developer Trainee","period":"Jan 2018 - May 2019","location":"Natal, Brazil","description":"Developed a web-based analytical tool for radio frequency graph analysis, supporting telecommunications monitoring. Automated administrative processes through a specialised email system.","responsibilities":["Developed web-based analytical tool for radio frequency graph analysis","Automated administrative processes through email system","Produced technical reports from telecommunications monitoring","Ensured regulatory compliance in reports and monitoring"],"achievements":["Built analytical tool improving monitoring efficiency by 40%","Automated 20+ administrative processes","Maintained 100% regulatory compliance in all technical reports"]}
+      }
+    },
+    "career": {"title":"Career Evolution","description":"A continuous journey of growth and learning","stages":[{"title":"Web Developer Trainee","description":"Started career at Anatel"},{"title":"Frontend Developer","description":"Scaling to complex web applications"},{"title":"Mobile Developer","description":"Expanding to React Native ecosystem"},{"title":"Full Stack Developer","description":"Working across frontend and backend"},{"title":"AI Engineer","description":"Shipping AI-driven solutions to production"}]},
+    "skills": {"title":"Skills & Technologies","description":"A comprehensive toolkit built over 5+ years of shipping software","categories":{"frontend":"Frontend","backend":"Backend","ai":"AI & Machine Learning","devops":"DevOps & Cloud","testing":"Testing & Quality","state":"State Management","security":"Banking & Security","methodologies":"Methodologies"}},
+    "values": {"items":{"learning":{"title":"Continuous Learning","description":"Constantly evolving skills and exploring new technologies to stay at the forefront of innovation."},"excellence":{"title":"Technical Excellence","description":"Shipping clean, maintainable, and production-ready code with comprehensive testing and documentation."},"problemSolving":{"title":"Problem Solving","description":"Translating complex requirements into scalable solutions that deliver real business value."},"security":{"title":"Security First","description":"Building systems with security at the core, from frontend flows to backend architectures."},"collaboration":{"title":"Team Collaboration","description":"Bridging disciplines and fostering inclusive tech communities through mentorship and knowledge sharing."},"production":{"title":"Ship to Production","description":"Driven by delivering AI-driven solutions and features that make a real impact in the market."}}},
+    "stats": {"items":{"experience":"Years of Experience","companies":"Major Companies","technologies":"Technologies","community":"Years Community Leadership"}},
+    "education": {"item":{"course":"Bachelor in Science and Technology","degree":"Emphasis in Applied Computing","period":"2014 - 2023","highlights":["Research focus: M-NFT (Mirror Novelty Fashion Trade)","Applied Computing specialization","Foundation in modern computer science principles"]},"qualifications":{"portuguese":"Portuguese (Native)","english":"English (Advanced)","workPermit":"Critical Skills Work Permit Eligible (Ireland)"}},
+    "achievements": {"items":{"community":{"category":"Community Leadership","title":"Google Developer Groups & Women Techmakers Ambassador","description":"Organized technology events and mentored developers across 2023, 2024, and 2025, promoting diversity and inclusion in the tech sector.","date":"Mar 2022 - Present"},"speaking":{"category":"Public Speaking","title":"Tech Event Organizer","description":"Facilitated engaging technology events, sharing knowledge with the developer community and fostering collaborative learning environments.","date":"2023 - 2025"},"research":{"category":"Research","title":"Research Focus: M-NFT","description":"Academic research on Mirror Novelty Fashion Trade during Bachelor studies, contributing to emerging technology concepts.","date":"2014 - 2023"},"ai":{"category":"Technical Achievement","title":"Production AI Systems","description":"Successfully shipped AI-driven solutions to production with RAG pipelines, LangChain integration, and MLflow deployment at MAD.","date":"2025 - Present"}},"tags":{"leadership":"Leadership","mentorship":"Mentorship","diversity":"Diversity","speaking":"Speaking","events":"Events","community":"Community","research":"Research","innovation":"Innovation","academic":"Academic","ai":"AI/ML","production":"Production","engineering":"Engineering"}}
+    },
   "contact": {
     "title": "Contact",
     "form": {

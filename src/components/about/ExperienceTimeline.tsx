@@ -1,20 +1,17 @@
 import { TimelineItem, type TimelineItemProps } from './TimelineItem';
 import { motion } from 'framer-motion';
+import { useTranslation } from 'react-i18next';
 
 const EXPERIENCES: TimelineItemProps[] = [
   {
-    title: 'AI Engineer',
+    title: 'about.experience.items.mad.title',
     company: 'MAD - Mobile Application Defense',
-    period: 'Apr 2025 - May 2026 (Present)',
-    location: 'Sao Paulo, Brazil',
-    description:
-      'Building backend services in Python and FastAPI, designing clean RESTful APIs and integrating AI/ML models into production data flows.',
+    period: 'about.experience.items.mad.period', location: 'about.experience.items.mad.location',
+    description: 'about.experience.items.mad.description',
     responsibilities: [
-      'Built backend services in Python and FastAPI, designing clean RESTful APIs and integrating AI/ML models into production data flows',
-      'Engineered data-driven features by embedding ML models into backend architectures, with full documentation for downstream consumers',
-      'Modernised development workflows by adopting Docker for consistency across development and deployment environments',
-      'Delivered scalable solutions to complex security challenges, translating technical requirements into maintainable code',
-      'Bridged frontend and backend perspectives in a multidisciplinary team, applying best practices in data normalisation and threat detection',
+      'about.experience.items.mad.responsibilities.0', 'about.experience.items.mad.responsibilities.1',
+      'about.experience.items.mad.responsibilities.2', 'about.experience.items.mad.responsibilities.3',
+      'about.experience.items.mad.responsibilities.4',
     ],
     technologies: [
       'Python',
@@ -29,47 +26,37 @@ const EXPERIENCES: TimelineItemProps[] = [
       'Event-driven Design',
     ],
     achievements: [
-      'Integrated ML models into production data flows with comprehensive documentation',
-      'Designed scalable security solutions addressing complex threat detection requirements',
-      'Modernized workflows with Docker containerization across development and deployment',
+      'about.experience.items.mad.achievements.0', 'about.experience.items.mad.achievements.1',
+      'about.experience.items.mad.achievements.2',
     ],
     isLatest: true,
     index: 0,
   },
   {
-    title: 'Frontend Developer',
+    title: 'about.experience.items.geowellex.title',
     company: 'Geowellex - Drilling and Geology Automation',
-    period: 'Apr 2023 - May 2024',
-    location: 'Natal, Brazil',
-    description:
-      'Developed the frontend for Automud, an AI-powered platform for automated geological interpretation and synthetic LWD curve generation. Built WellWatcher, a global solution for real-time monitoring of oil wells.',
+    period: 'about.experience.items.geowellex.period', location: 'about.experience.items.geowellex.location',
+    description: 'about.experience.items.geowellex.description',
     responsibilities: [
-      'Developed frontend for Automud, an AI-powered platform for geological interpretation',
-      'Built WellWatcher for real-time monitoring of oil wells globally',
-      'Implemented responsive and performant UI components',
-      'Collaborated with backend team to integrate complex geological data visualization',
+      'about.experience.items.geowellex.responsibilities.0', 'about.experience.items.geowellex.responsibilities.1',
+      'about.experience.items.geowellex.responsibilities.2', 'about.experience.items.geowellex.responsibilities.3',
     ],
     technologies: ['React', 'TypeScript', 'Expo', 'Vite', 'REST APIs', 'Agile'],
     achievements: [
-      'Successfully launched Automud platform with geological AI integration',
-      'Built global WellWatcher solution for real-time monitoring',
-      'Achieved 60+ FPS performance on complex geological visualizations',
+      'about.experience.items.geowellex.achievements.0', 'about.experience.items.geowellex.achievements.1',
+      'about.experience.items.geowellex.achievements.2',
     ],
     isLatest: false,
     index: 1,
   },
   {
-    title: 'Frontend Developer (Mobile)',
+    title: 'about.experience.items.maistodos.title',
     company: 'MaisTODOS',
-    period: 'Apr 2022 - Oct 2022',
-    location: 'Ribeirao Preto, Brazil',
-    description:
-      'Developed high-security financial banking flows and mobile interfaces in React Native. Integrated complex banking APIs against strict Design System and REST architecture requirements.',
+    period: 'about.experience.items.maistodos.period', location: 'about.experience.items.maistodos.location',
+    description: 'about.experience.items.maistodos.description',
     responsibilities: [
-      'Developed high-security financial banking flows in React Native',
-      'Integrated complex banking APIs with strict security requirements',
-      'Ensured code reliability through rigorous unit testing and Storybook documentation',
-      'Followed strict Design System and REST architecture requirements',
+      'about.experience.items.maistodos.responsibilities.0', 'about.experience.items.maistodos.responsibilities.1',
+      'about.experience.items.maistodos.responsibilities.2', 'about.experience.items.maistodos.responsibilities.3',
     ],
     technologies: [
       'React Native',
@@ -81,75 +68,59 @@ const EXPERIENCES: TimelineItemProps[] = [
       'Agile',
     ],
     achievements: [
-      'Delivered secure financial flows meeting banking compliance standards',
-      'Maintained 90%+ code coverage through unit testing in Jest',
-      'Created comprehensive Storybook documentation for banking components',
+      'about.experience.items.maistodos.achievements.0', 'about.experience.items.maistodos.achievements.1',
+      'about.experience.items.maistodos.achievements.2',
     ],
     isLatest: false,
     index: 2,
   },
   {
-    title: 'Frontend Developer',
+    title: 'about.experience.items.klever.title',
     company: 'Klever Wallet',
-    period: 'Dec 2020 - Apr 2021',
-    location: 'Sao Paulo, Brazil',
-    description:
-      'Contributed to a high-scale mobile crypto wallet in React Native and built internal admin systems in Vue.js, with unit testing in Jest and RTL.',
+    period: 'about.experience.items.klever.period', location: 'about.experience.items.klever.location',
+    description: 'about.experience.items.klever.description',
     responsibilities: [
-      'Contributed to React Native crypto wallet development',
-      'Built internal admin systems using Vue.js',
-      'Implemented unit testing with Jest and RTL',
-      'Maintained code quality and performance standards',
+      'about.experience.items.klever.responsibilities.0', 'about.experience.items.klever.responsibilities.1',
+      'about.experience.items.klever.responsibilities.2', 'about.experience.items.klever.responsibilities.3',
     ],
     technologies: ['React Native', 'Vue.js', 'GraphQL', 'Gitflow', 'Jest', 'RTL'],
     achievements: [
-      'Contributed to high-scale crypto wallet handling millions in transactions',
-      'Developed admin systems supporting wallet operations',
-      'Maintained code quality through comprehensive test coverage',
+      'about.experience.items.klever.achievements.0', 'about.experience.items.klever.achievements.1',
+      'about.experience.items.klever.achievements.2',
     ],
     isLatest: false,
     index: 3,
   },
   {
-    title: 'Frontend Developer',
+    title: 'about.experience.items.soulphia.title',
     company: 'Soulphia',
-    period: 'Nov 2019 - Dec 2020',
-    location: 'New York, USA',
-    description:
-      'Led a codebase refactor to establish modern development patterns and fully responsive design. Implemented UI components against strict design requirements for an educational platform.',
+    period: 'about.experience.items.soulphia.period', location: 'about.experience.items.soulphia.location',
+    description: 'about.experience.items.soulphia.description',
     responsibilities: [
-      'Led codebase refactoring for modern development patterns',
-      'Established fully responsive design across the platform',
-      'Implemented UI components against strict design requirements',
-      'Mentored junior developers on best practices',
+      'about.experience.items.soulphia.responsibilities.0', 'about.experience.items.soulphia.responsibilities.1',
+      'about.experience.items.soulphia.responsibilities.2', 'about.experience.items.soulphia.responsibilities.3',
     ],
     technologies: ['React Native', 'Bootstrap', 'Responsive Design'],
     achievements: [
-      'Successfully refactored codebase improving maintainability by 50%',
-      'Implemented fully responsive design across all platforms',
-      'Established patterns adopted by the entire frontend team',
+      'about.experience.items.soulphia.achievements.0', 'about.experience.items.soulphia.achievements.1',
+      'about.experience.items.soulphia.achievements.2',
     ],
     isLatest: false,
     index: 4,
   },
   {
-    title: 'Web Developer Trainee',
+    title: 'about.experience.items.anatel.title',
     company: 'Anatel - National Telecommunications Agency',
-    period: 'Jan 2018 - May 2019',
-    location: 'Natal, Brazil',
-    description:
-      'Developed a web-based analytical tool for radio frequency graph analysis, supporting telecommunications monitoring. Automated administrative processes through a specialised email system.',
+    period: 'about.experience.items.anatel.period', location: 'about.experience.items.anatel.location',
+    description: 'about.experience.items.anatel.description',
     responsibilities: [
-      'Developed web-based analytical tool for radio frequency graph analysis',
-      'Automated administrative processes through email system',
-      'Produced technical reports from telecommunications monitoring',
-      'Ensured regulatory compliance in reports and monitoring',
+      'about.experience.items.anatel.responsibilities.0', 'about.experience.items.anatel.responsibilities.1',
+      'about.experience.items.anatel.responsibilities.2', 'about.experience.items.anatel.responsibilities.3',
     ],
     technologies: ['HTML', 'CSS', 'Bootstrap', 'Data Analysis', 'Technical Reporting'],
     achievements: [
-      'Built analytical tool improving monitoring efficiency by 40%',
-      'Automated 20+ administrative processes',
-      'Maintained 100% regulatory compliance in all technical reports',
+      'about.experience.items.anatel.achievements.0', 'about.experience.items.anatel.achievements.1',
+      'about.experience.items.anatel.achievements.2',
     ],
     isLatest: false,
     index: 5,
@@ -157,6 +128,8 @@ const EXPERIENCES: TimelineItemProps[] = [
 ];
 
 export const ExperienceTimeline = () => {
+  const { t } = useTranslation();
+
   return (
     <section className="py-20 sm:py-32">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -168,10 +141,10 @@ export const ExperienceTimeline = () => {
           className="mb-16"
         >
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900 dark:text-white mb-4">
-            Professional Journey
+            {t('about.experience.title')}
           </h2>
           <p className="text-lg text-slate-600 dark:text-slate-400">
-            5+ years of experience shipping production-ready software and AI solutions
+            {t('about.experience.description')}
           </p>
         </motion.div>
 
@@ -189,14 +162,14 @@ export const ExperienceTimeline = () => {
               >
                 <div className="w-1/2">
                   {idx % 2 === 0 ? (
-                    <TimelineItem {...exp} />
+                    <TimelineItem {...exp} title={t(exp.title)} period={t(exp.period)} location={t(exp.location)} description={t(exp.description)} responsibilities={exp.responsibilities.map((key) => t(key))} achievements={exp.achievements.map((key) => t(key))} />
                   ) : (
                     <div />
                   )}
                 </div>
                 <div className="w-1/2">
                   {idx % 2 !== 0 ? (
-                    <TimelineItem {...exp} />
+                    <TimelineItem {...exp} title={t(exp.title)} period={t(exp.period)} location={t(exp.location)} description={t(exp.description)} responsibilities={exp.responsibilities.map((key) => t(key))} achievements={exp.achievements.map((key) => t(key))} />
                   ) : (
                     <div />
                   )}
@@ -208,7 +181,7 @@ export const ExperienceTimeline = () => {
           {/* Timeline items - mobile/tablet layout */}
           <div className="md:hidden w-full max-w-2xl">
             {EXPERIENCES.map((exp) => (
-              <TimelineItem key={exp.index} {...exp} />
+              <TimelineItem key={exp.index} {...exp} title={t(exp.title)} period={t(exp.period)} location={t(exp.location)} description={t(exp.description)} responsibilities={exp.responsibilities.map((key) => t(key))} achievements={exp.achievements.map((key) => t(key))} />
             ))}
           </div>
         </div>

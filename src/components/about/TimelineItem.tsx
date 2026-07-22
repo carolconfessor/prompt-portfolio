@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { MapPin, Calendar, Zap } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 export interface TimelineItemProps {
   title: string;
@@ -28,6 +29,8 @@ export const TimelineItem = ({
   isLatest = false,
   index,
 }: TimelineItemProps) => {
+  const { t } = useTranslation();
+
   return (
     <motion.div
       initial={{ opacity: 0, x: -20 }}
@@ -69,7 +72,7 @@ export const TimelineItem = ({
             {isLatest && (
               <Badge variant="default" className="shrink-0">
                 <Zap className="w-3 h-3 mr-1" />
-                Current
+                {t('about.experience.current')}
               </Badge>
             )}
           </div>
@@ -95,7 +98,7 @@ export const TimelineItem = ({
           {responsibilities.length > 0 && (
             <div>
               <h4 className="font-semibold text-slate-900 dark:text-white mb-2 text-sm uppercase tracking-wider">
-                Responsibilities
+                {t('about.experience.responsibilities')}
               </h4>
               <ul className="space-y-1">
                 {responsibilities.map((resp, idx) => (
@@ -115,7 +118,7 @@ export const TimelineItem = ({
           {achievements.length > 0 && (
             <div>
               <h4 className="font-semibold text-slate-900 dark:text-white mb-2 text-sm uppercase tracking-wider">
-                Key Achievements
+                {t('about.experience.achievements')}
               </h4>
               <ul className="space-y-1">
                 {achievements.map((achievement, idx) => (
@@ -135,7 +138,7 @@ export const TimelineItem = ({
           {technologies.length > 0 && (
             <div>
               <h4 className="font-semibold text-slate-900 dark:text-white mb-2 text-sm uppercase tracking-wider">
-                Technologies
+                {t('about.experience.technologies')}
               </h4>
               <div className="flex flex-wrap gap-2">
                 {technologies.map((tech, idx) => (

@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import { Card, CardContent } from '@/components/ui/card';
+import { useTranslation } from 'react-i18next';
 
 interface Stat {
   value: string;
@@ -10,21 +11,21 @@ interface Stat {
 const STATS: Stat[] = [
   {
     value: '5',
-    label: 'Years of Experience',
+    label: 'about.stats.items.experience',
     suffix: '+',
   },
   {
     value: '6',
-    label: 'Major Companies',
+    label: 'about.stats.items.companies',
   },
   {
     value: '20',
-    label: 'Technologies',
+    label: 'about.stats.items.technologies',
     suffix: '+',
   },
   {
     value: '3',
-    label: 'Years Community Leadership',
+    label: 'about.stats.items.community',
   },
 ];
 
@@ -49,6 +50,8 @@ const itemVariants = {
 };
 
 export const StatsSection = () => {
+  const { t } = useTranslation();
+
   return (
     <section className="py-20 sm:py-32 bg-gradient-to-br from-slate-50 to-slate-100 dark:from-slate-900 dark:to-slate-800">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -60,10 +63,10 @@ export const StatsSection = () => {
           className="mb-16 text-center"
         >
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900 dark:text-white mb-4">
-            By The Numbers
+            {t('about.stats.title')}
           </h2>
           <p className="text-lg text-slate-600 dark:text-slate-400">
-            A snapshot of my professional journey
+            {t('about.stats.description')}
           </p>
         </motion.div>
 
@@ -90,7 +93,7 @@ export const StatsSection = () => {
                       )}
                     </div>
                     <p className="text-sm md:text-base font-medium text-slate-600 dark:text-slate-400">
-                      {stat.label}
+                      {t(stat.label)}
                     </p>
                   </div>
                 </CardContent>

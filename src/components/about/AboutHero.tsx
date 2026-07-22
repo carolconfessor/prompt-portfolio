@@ -1,8 +1,11 @@
 import { motion } from 'framer-motion';
 import { Download } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import { Button } from '@/components/ui/button';
 
 export const AboutHero = () => {
+  const { t } = useTranslation();
+
   const handleDownloadCV = () => {
     // In a real scenario, this would download the CV
     console.log('Downloading CV...');
@@ -29,7 +32,7 @@ export const AboutHero = () => {
               <div className="relative w-64 h-64 sm:w-72 sm:h-72 rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700 shadow-2xl">
                 {/* Placeholder avatar */}
                 <div className="w-full h-full bg-gradient-to-br from-blue-400 to-purple-600 flex items-center justify-center">
-                  <div className="text-white text-6xl font-bold">CF</div>
+                  <div className="text-white text-6xl font-bold">CC</div>
                 </div>
               </div>
 
@@ -40,7 +43,7 @@ export const AboutHero = () => {
                 className="absolute -bottom-4 -right-4 bg-white dark:bg-slate-800 rounded-full px-4 py-2 shadow-lg border border-slate-200 dark:border-slate-700"
               >
                 <p className="text-sm font-semibold text-slate-900 dark:text-white">
-                  AI Engineer
+                  {t('about.hero.role')}
                 </p>
               </motion.div>
             </div>
@@ -60,7 +63,7 @@ export const AboutHero = () => {
                   Carol Confessor
                 </h1>
                 <p className="text-lg sm:text-xl text-blue-600 dark:text-blue-400 font-semibold">
-                  Full Stack Developer & AI Engineer
+                  {t('about.hero.title')}
                 </p>
               </div>
 
@@ -85,14 +88,12 @@ export const AboutHero = () => {
                     d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
                   />
                 </svg>
-                <span>Dublin, Ireland</span>
+                <span>{t('about.hero.location')}</span>
               </div>
 
               {/* Description */}
               <p className="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed max-w-xl">
-                Full Stack Developer with 5+ years of experience across TypeScript, Python, and
-                modern AI frameworks. Focused on shipping AI-driven solutions to production with
-                technical excellence and continuous improvement.
+                {t('about.hero.description')}
               </p>
 
               {/* Contact info */}
@@ -111,7 +112,7 @@ export const AboutHero = () => {
                   className="gap-2"
                 >
                   <Download className="w-4 h-4" />
-                  Download CV
+                  {t('about.actions.downloadCv')}
                 </Button>
 
                 <Button
@@ -126,7 +127,7 @@ export const AboutHero = () => {
                     rel="noopener noreferrer"
                   >
                     {/* <Linkedin className="w-4 h-4" /> */}
-                    LinkedIn
+                    {t('about.actions.linkedin')}
                   </a>
                 </Button>
 
@@ -142,7 +143,7 @@ export const AboutHero = () => {
                     rel="noopener noreferrer"
                   >
                     {/* <Github className="w-4 h-4" /> */}
-                    GitHub
+                    {t('about.actions.github')}
                   </a>
                 </Button>
               </div>

@@ -1,8 +1,11 @@
 import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/button';
 import { Download, Mail, ArrowRight } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 export const CallToAction = () => {
+  const { t } = useTranslation();
+
   return (
     <section className="relative overflow-hidden py-20 sm:py-32">
       {/* Background gradient */}
@@ -38,13 +41,12 @@ export const CallToAction = () => {
         >
           {/* Main heading */}
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white mb-6">
-            Let's Build Something Amazing Together
+            {t('about.cta.title')}
           </h2>
 
           {/* Subheading */}
           <p className="text-lg sm:text-xl text-white/90 mb-12 leading-relaxed">
-            I'm always interested in hearing about new projects and opportunities. Whether you want to
-            discuss tech, collaborate on exciting ideas, or just connect—let's talk.
+            {t('about.cta.description')}
           </p>
 
           {/* CTA Buttons */}
@@ -62,7 +64,7 @@ export const CallToAction = () => {
             >
               <a href="mailto:anny.confessor@gmail.com">
                 <Mail className="w-5 h-5" />
-                Contact Me
+                {t('about.actions.contact')}
               </a>
             </Button>
 
@@ -72,7 +74,7 @@ export const CallToAction = () => {
               className="gap-2 border-white text-white hover:bg-white/10"
             >
               <Download className="w-5 h-5" />
-              Download Resume
+              {t('about.actions.downloadResume')}
             </Button>
           </motion.div>
 

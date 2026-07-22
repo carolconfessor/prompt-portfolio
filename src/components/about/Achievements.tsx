@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Award, Users, Megaphone, BookOpen } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 interface Achievement {
   icon: React.ReactNode;
@@ -15,39 +16,27 @@ interface Achievement {
 const ACHIEVEMENTS: Achievement[] = [
   {
     icon: <Users className="w-6 h-6" />,
-    category: 'Community Leadership',
-    title: 'Google Developer Groups & Women Techmakers Ambassador',
-    description:
-      'Organized technology events and mentored developers across 2023, 2024, and 2025, promoting diversity and inclusion in the tech sector.',
-    date: 'Mar 2022 - Present',
-    tags: ['Leadership', 'Mentorship', 'Diversity'],
+    category: 'about.achievements.items.community.category', title: 'about.achievements.items.community.title',
+    description: 'about.achievements.items.community.description', date: 'about.achievements.items.community.date',
+    tags: ['about.achievements.tags.leadership', 'about.achievements.tags.mentorship', 'about.achievements.tags.diversity'],
   },
   {
     icon: <Megaphone className="w-6 h-6" />,
-    category: 'Public Speaking',
-    title: 'Tech Event Organizer',
-    description:
-      'Facilitated engaging technology events, sharing knowledge with the developer community and fostering collaborative learning environments.',
-    date: '2023 - 2025',
-    tags: ['Speaking', 'Events', 'Community'],
+    category: 'about.achievements.items.speaking.category', title: 'about.achievements.items.speaking.title',
+    description: 'about.achievements.items.speaking.description', date: 'about.achievements.items.speaking.date',
+    tags: ['about.achievements.tags.speaking', 'about.achievements.tags.events', 'about.achievements.tags.community'],
   },
   {
     icon: <BookOpen className="w-6 h-6" />,
-    category: 'Research',
-    title: 'Research Focus: M-NFT',
-    description:
-      'Academic research on Mirror Novelty Fashion Trade during Bachelor studies, contributing to emerging technology concepts.',
-    date: '2014 - 2023',
-    tags: ['Research', 'Innovation', 'Academic'],
+    category: 'about.achievements.items.research.category', title: 'about.achievements.items.research.title',
+    description: 'about.achievements.items.research.description', date: 'about.achievements.items.research.date',
+    tags: ['about.achievements.tags.research', 'about.achievements.tags.innovation', 'about.achievements.tags.academic'],
   },
   {
     icon: <Award className="w-6 h-6" />,
-    category: 'Technical Achievement',
-    title: 'Production AI Systems',
-    description:
-      'Successfully shipped AI-driven solutions to production with RAG pipelines, LangChain integration, and MLflow deployment at MAD.',
-    date: '2025 - Present',
-    tags: ['AI/ML', 'Production', 'Engineering'],
+    category: 'about.achievements.items.ai.category', title: 'about.achievements.items.ai.title',
+    description: 'about.achievements.items.ai.description', date: 'about.achievements.items.ai.date',
+    tags: ['about.achievements.tags.ai', 'about.achievements.tags.production', 'about.achievements.tags.engineering'],
   },
 ];
 
@@ -72,6 +61,8 @@ const itemVariants = {
 };
 
 export const Achievements = () => {
+  const { t } = useTranslation();
+
   return (
     <section className="py-20 sm:py-32">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -83,10 +74,10 @@ export const Achievements = () => {
           className="mb-16"
         >
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900 dark:text-white mb-4">
-            Achievements & Impact
+            {t('about.achievements.title')}
           </h2>
           <p className="text-lg text-slate-600 dark:text-slate-400">
-            Highlights of contributions and accomplishments
+            {t('about.achievements.description')}
           </p>
         </motion.div>
 
@@ -106,26 +97,26 @@ export const Achievements = () => {
                       {achievement.icon}
                     </div>
                     <Badge variant="outline" className="shrink-0">
-                      {achievement.category}
+                      {t(achievement.category)}
                     </Badge>
                   </div>
 
-                  <CardTitle className="text-lg">{achievement.title}</CardTitle>
+                  <CardTitle className="text-lg">{t(achievement.title)}</CardTitle>
                   {achievement.date && (
-                    <CardDescription className="text-sm">{achievement.date}</CardDescription>
+                    <CardDescription className="text-sm">{t(achievement.date)}</CardDescription>
                   )}
                 </CardHeader>
 
                 <CardContent className="space-y-4">
                   <p className="text-slate-600 dark:text-slate-400 leading-relaxed">
-                    {achievement.description}
+                    {t(achievement.description)}
                   </p>
 
                   {achievement.tags && achievement.tags.length > 0 && (
                     <div className="flex flex-wrap gap-2 pt-2">
                       {achievement.tags.map((tag, idx) => (
                         <Badge key={idx} variant="secondary" className="text-xs">
-                          {tag}
+                          {t(tag)}
                         </Badge>
                       ))}
                     </div>

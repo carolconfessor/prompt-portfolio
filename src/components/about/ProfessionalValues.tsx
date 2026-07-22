@@ -8,6 +8,7 @@ import {
   Shield,
   Rocket,
 } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 interface Value {
   title: string;
@@ -18,44 +19,38 @@ interface Value {
 
 const VALUES: Value[] = [
   {
-    title: 'Continuous Learning',
-    description:
-      'Constantly evolving skills and exploring new technologies to stay at the forefront of innovation.',
+    title: 'about.values.items.learning.title',
+    description: 'about.values.items.learning.description',
     icon: <Brain className="w-8 h-8" />,
     color: 'from-blue-500 to-cyan-500',
   },
   {
-    title: 'Technical Excellence',
-    description:
-      'Shipping clean, maintainable, and production-ready code with comprehensive testing and documentation.',
+    title: 'about.values.items.excellence.title',
+    description: 'about.values.items.excellence.description',
     icon: <Zap className="w-8 h-8" />,
     color: 'from-yellow-500 to-orange-500',
   },
   {
-    title: 'Problem Solving',
-    description:
-      'Translating complex requirements into scalable solutions that deliver real business value.',
+    title: 'about.values.items.problemSolving.title',
+    description: 'about.values.items.problemSolving.description',
     icon: <Target className="w-8 h-8" />,
     color: 'from-purple-500 to-pink-500',
   },
   {
-    title: 'Security First',
-    description:
-      'Building systems with security at the core, from frontend flows to backend architectures.',
+    title: 'about.values.items.security.title',
+    description: 'about.values.items.security.description',
     icon: <Shield className="w-8 h-8" />,
     color: 'from-red-500 to-rose-500',
   },
   {
-    title: 'Team Collaboration',
-    description:
-      'Bridging disciplines and fostering inclusive tech communities through mentorship and knowledge sharing.',
+    title: 'about.values.items.collaboration.title',
+    description: 'about.values.items.collaboration.description',
     icon: <Users className="w-8 h-8" />,
     color: 'from-green-500 to-emerald-500',
   },
   {
-    title: 'Ship to Production',
-    description:
-      'Driven by delivering AI-driven solutions and features that make a real impact in the market.',
+    title: 'about.values.items.production.title',
+    description: 'about.values.items.production.description',
     icon: <Rocket className="w-8 h-8" />,
     color: 'from-indigo-500 to-purple-500',
   },
@@ -82,6 +77,8 @@ const itemVariants = {
 };
 
 export const ProfessionalValues = () => {
+  const { t } = useTranslation();
+
   return (
     <section className="py-20 sm:py-32">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -93,10 +90,10 @@ export const ProfessionalValues = () => {
           className="mb-16"
         >
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900 dark:text-white mb-4">
-            Professional Values
+            {t('about.values.title')}
           </h2>
           <p className="text-lg text-slate-600 dark:text-slate-400">
-            Core principles that guide my work and decisions
+            {t('about.values.description')}
           </p>
         </motion.div>
 
@@ -120,12 +117,12 @@ export const ProfessionalValues = () => {
 
                   {/* Title */}
                   <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-2">
-                    {value.title}
+                    {t(value.title)}
                   </h3>
 
                   {/* Description */}
                   <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                    {value.description}
+                    {t(value.description)}
                   </p>
                 </CardContent>
               </Card>

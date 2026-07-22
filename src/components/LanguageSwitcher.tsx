@@ -2,7 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { availableLanguages, type SupportedLanguage } from '@/i18n/i18n'
 
 export function LanguageSwitcher() {
-  const { i18n, t } = useTranslation()
+  const { i18n } = useTranslation()
   const currentLanguage = (i18n.resolvedLanguage ?? 'en') as SupportedLanguage
 
   return (

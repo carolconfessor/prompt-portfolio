@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Calendar, BookOpen } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 interface EducationItem {
   university: string;
@@ -14,18 +15,19 @@ interface EducationItem {
 const EDUCATION: EducationItem[] = [
   {
     university: 'Federal University of Rio Grande do Norte (UFRN)',
-    course: 'Bachelor in Science and Technology',
-    degree: 'Emphasis in Applied Computing',
-    period: '2014 - 2023',
+    course: 'about.education.item.course',
+    degree: 'about.education.item.degree',
+    period: 'about.education.item.period',
     highlights: [
-      'Research focus: M-NFT (Mirror Novelty Fashion Trade)',
-      'Applied Computing specialization',
-      'Foundation in modern computer science principles',
+      'about.education.item.highlights.0', 'about.education.item.highlights.1',
+      'about.education.item.highlights.2',
     ],
   },
 ];
 
 export const EducationTimeline = () => {
+  const { t } = useTranslation();
+
   return (
     <section className="py-20 sm:py-32 bg-gradient-to-br from-slate-50 to-slate-100 dark:from-slate-900 dark:to-slate-800">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -37,10 +39,10 @@ export const EducationTimeline = () => {
           className="mb-16"
         >
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900 dark:text-white mb-4">
-            Education
+            {t('about.education.title')}
           </h2>
           <p className="text-lg text-slate-600 dark:text-slate-400">
-            Continuous learning and academic foundation
+            {t('about.education.description')}
           </p>
         </motion.div>
 
@@ -59,9 +61,9 @@ export const EducationTimeline = () => {
                     <div className="flex-1">
                       <div className="flex items-center gap-2 mb-2">
                         <BookOpen className="w-5 h-5 text-blue-600 dark:text-blue-400" />
-                        <Badge variant="default">{edu.degree}</Badge>
+                        <Badge variant="default">{t(edu.degree)}</Badge>
                       </div>
-                      <CardTitle className="text-xl mb-1">{edu.course}</CardTitle>
+                      <CardTitle className="text-xl mb-1">{t(edu.course)}</CardTitle>
                       <CardDescription className="text-base font-semibold text-slate-700 dark:text-slate-300">
                         {edu.university}
                       </CardDescription>
@@ -71,7 +73,7 @@ export const EducationTimeline = () => {
                   {/* Period */}
                   <div className="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-400 pt-2">
                     <Calendar className="w-4 h-4" />
-                    {edu.period}
+                    {t(edu.period)}
                   </div>
                 </CardHeader>
 
@@ -80,7 +82,7 @@ export const EducationTimeline = () => {
                   {edu.highlights.length > 0 && (
                     <div>
                       <h4 className="font-semibold text-slate-900 dark:text-white mb-3 text-sm uppercase tracking-wider">
-                        Highlights
+                        {t('about.education.highlights')}
                       </h4>
                       <ul className="space-y-2">
                         {edu.highlights.map((highlight, idx) => (
@@ -89,7 +91,7 @@ export const EducationTimeline = () => {
                             className="text-sm text-slate-600 dark:text-slate-400 flex gap-2"
                           >
                             <span className="text-blue-600 dark:text-blue-400 mt-1">•</span>
-                            <span>{highlight}</span>
+                            <span>{t(highlight)}</span>
                           </li>
                         ))}
                       </ul>
@@ -113,12 +115,12 @@ export const EducationTimeline = () => {
             <CardContent className="pt-6">
               <div className="space-y-3">
                 <p className="text-sm font-semibold text-slate-900 dark:text-white">
-                  Additional Qualifications
+                  {t('about.education.additionalQualifications')}
                 </p>
                 <div className="flex flex-wrap gap-2">
-                  <Badge variant="secondary">Portuguese (Native)</Badge>
-                  <Badge variant="secondary">English (Advanced)</Badge>
-                  <Badge variant="secondary">Critical Skills Work Permit Eligible (Ireland)</Badge>
+                  <Badge variant="secondary">{t('about.education.qualifications.portuguese')}</Badge>
+                  <Badge variant="secondary">{t('about.education.qualifications.english')}</Badge>
+                  <Badge variant="secondary">{t('about.education.qualifications.workPermit')}</Badge>
                 </div>
               </div>
             </CardContent>

@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { useTranslation } from 'react-i18next';
 
 interface SkillCategory {
   name: string;
@@ -10,42 +11,42 @@ interface SkillCategory {
 
 const SKILL_CATEGORIES: SkillCategory[] = [
   {
-    name: 'Frontend',
+    name: 'about.skills.categories.frontend',
     skills: ['React', 'TypeScript', 'Vite', 'React Native', 'Expo', 'Bootstrap'],
     color: 'blue',
   },
   {
-    name: 'Backend',
+    name: 'about.skills.categories.backend',
     skills: ['Node.js', 'FastAPI', 'Python', 'REST APIs', 'GraphQL'],
     color: 'purple',
   },
   {
-    name: 'AI & Machine Learning',
+    name: 'about.skills.categories.ai',
     skills: ['LangChain', 'LlamaIndex', 'LangGraph', 'RAG', 'MLflow', 'Pandas'],
     color: 'pink',
   },
   {
-    name: 'DevOps & Cloud',
+    name: 'about.skills.categories.devops',
     skills: ['Docker', 'Gitflow', 'Event-driven Design'],
     color: 'orange',
   },
   {
-    name: 'Testing & Quality',
+    name: 'about.skills.categories.testing',
     skills: ['Jest', 'RTL', 'Storybook', 'Unit Testing'],
     color: 'green',
   },
   {
-    name: 'State Management',
+    name: 'about.skills.categories.state',
     skills: ['Context API', 'Axios'],
     color: 'cyan',
   },
   {
-    name: 'Banking & Security',
+    name: 'about.skills.categories.security',
     skills: ['High-Security Flows', 'Compliance', 'Device Fingerprinting', 'Fraud Detection'],
     color: 'red',
   },
   {
-    name: 'Methodologies',
+    name: 'about.skills.categories.methodologies',
     skills: ['Agile', 'Technical Leadership', 'Responsive Design', 'Data Analysis'],
     color: 'amber',
   },
@@ -87,6 +88,8 @@ const itemVariants = {
 };
 
 export const SkillsGrid = () => {
+  const { t } = useTranslation();
+
   return (
     <section className="py-20 sm:py-32">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -98,10 +101,10 @@ export const SkillsGrid = () => {
           className="mb-16"
         >
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900 dark:text-white mb-4">
-            Skills & Technologies
+            {t('about.skills.title')}
           </h2>
           <p className="text-lg text-slate-600 dark:text-slate-400">
-            A comprehensive toolkit built over 5+ years of shipping software
+            {t('about.skills.description')}
           </p>
         </motion.div>
 
@@ -116,7 +119,7 @@ export const SkillsGrid = () => {
             <motion.div key={index} variants={itemVariants}>
               <Card className="h-full hover:shadow-lg transition-shadow">
                 <CardHeader>
-                  <CardTitle className="text-lg">{category.name}</CardTitle>
+                  <CardTitle className="text-lg">{t(category.name)}</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <div className="flex flex-wrap gap-2">

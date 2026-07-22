@@ -47,8 +47,73 @@
   },
   "about": {
     "title": "Sobre",
-    "description": "Essa estrutura foi montada como base para um projeto escalável, com responsabilidades bem separadas e bibliotecas modernas."
-  },
+    "description": "Essa estrutura foi montada como base para um projeto escalável, com responsabilidades bem separadas e bibliotecas modernas.",
+    "hero": {
+      "role": "Engenheira de IA",
+      "title": "Desenvolvedora Full Stack & Engenheira de IA",
+      "location": "Dublin, Irlanda",
+      "description": "Desenvolvedora Full Stack com mais de 5 anos de experiência em TypeScript, Python e frameworks modernos de IA. Focada em levar soluções baseadas em IA para produção com excelência técnica e melhoria contínua."
+    },
+    "actions": {
+      "downloadCv": "Baixar CV",
+      "downloadResume": "Baixar currículo",
+      "contact": "Entre em contato",
+      "linkedin": "LinkedIn",
+      "github": "GitHub"
+    },
+    "experience": {
+      "title": "Jornada profissional",
+      "description": "Mais de 5 anos entregando software pronto para produção e soluções de IA",
+      "current": "Atual",
+      "responsibilities": "Responsabilidades",
+      "achievements": "Principais conquistas",
+      "technologies": "Tecnologias"
+    },
+    "career": {
+      "title": "Evolução da carreira",
+      "description": "Uma jornada contínua de crescimento e aprendizado"
+    },
+    "skills": {
+      "title": "Habilidades e tecnologias",
+      "description": "Um conjunto completo de ferramentas desenvolvido em mais de 5 anos entregando software"
+    },
+    "values": {
+      "title": "Valores profissionais",
+      "description": "Princípios que orientam meu trabalho e minhas decisões"
+    },
+    "stats": {
+      "title": "Em números",
+      "description": "Um retrato da minha jornada profissional"
+    },
+    "education": {
+      "title": "Formação",
+      "description": "Aprendizado contínuo e base acadêmica",
+      "highlights": "Destaques",
+      "additionalQualifications": "Qualificações adicionais"
+    },
+    "achievements": {
+      "title": "Conquistas e impacto",
+      "description": "Destaques das contribuições e realizações"
+    },
+    "cta": {
+      "title": "Vamos construir algo incrível juntos",
+      "description": "Estou sempre interessada em conhecer novos projetos e oportunidades. Se quiser conversar sobre tecnologia, colaborar em ideias ou simplesmente se conectar, vamos conversar."
+    },
+    "experience": {"title":"Jornada profissional","description":"Mais de 5 anos entregando software pronto para produção e soluções de IA","current":"Atual","responsibilities":"Responsabilidades","achievements":"Principais conquistas","technologies":"Tecnologias","items": {
+      "mad":{"title":"Engenheira de IA","period":"abr. 2025 - maio 2026 (Atual)","location":"São Paulo, Brasil","description":"Construção de serviços de backend em Python e FastAPI, criação de APIs RESTful limpas e integração de modelos de IA/ML em fluxos de dados de produção.","responsibilities":["Construção de serviços de backend em Python e FastAPI, com APIs RESTful limpas e modelos de IA/ML em produção","Criação de funcionalidades orientadas a dados incorporando modelos de ML à arquitetura de backend, com documentação completa","Modernização dos fluxos de desenvolvimento com Docker para manter consistência entre desenvolvimento e implantação","Entrega de soluções escaláveis para desafios complexos de segurança, traduzindo requisitos técnicos em código sustentável","Integração das perspectivas de frontend e backend em uma equipe multidisciplinar, aplicando boas práticas de normalização de dados e detecção de ameaças"],"achievements":["Integração de modelos de ML em fluxos de produção com documentação completa","Criação de soluções de segurança escaláveis para requisitos complexos de detecção de ameaças","Modernização dos fluxos com conteinerização Docker no desenvolvimento e na implantação"]},
+      "geowellex":{"title":"Desenvolvedora Frontend","period":"abr. 2023 - maio 2024","location":"Natal, Brasil","description":"Desenvolvimento do frontend do Automud, plataforma com IA para interpretação geológica automatizada e geração de curvas LWD sintéticas. Construção do WellWatcher, solução global para monitoramento de poços de petróleo em tempo real.","responsibilities":["Desenvolvimento do frontend do Automud, plataforma com IA para interpretação geológica","Construção do WellWatcher para monitoramento de poços de petróleo em tempo real no mundo todo","Implementação de componentes de interface responsivos e performáticos","Colaboração com a equipe de backend na integração de visualizações complexas de dados geológicos"],"achievements":["Lançamento bem-sucedido da plataforma Automud com integração de IA geológica","Construção da solução global WellWatcher para monitoramento em tempo real","Desempenho de mais de 60 FPS em visualizações geológicas complexas"]},
+      "maistodos":{"title":"Desenvolvedora Frontend (Mobile)","period":"abr. 2022 - out. 2022","location":"Ribeirão Preto, Brasil","description":"Desenvolvimento de fluxos financeiros bancários de alta segurança e interfaces mobile em React Native. Integração de APIs bancárias complexas conforme requisitos rigorosos de Design System e arquitetura REST.","responsibilities":["Desenvolvimento de fluxos financeiros bancários de alta segurança em React Native","Integração de APIs bancárias complexas com requisitos rigorosos de segurança","Garantia da confiabilidade do código com testes unitários rigorosos e documentação no Storybook","Adoção de requisitos rigorosos de Design System e arquitetura REST"],"achievements":["Entrega de fluxos financeiros seguros em conformidade com padrões bancários","Manutenção de mais de 90% de cobertura com testes unitários em Jest","Criação de documentação completa no Storybook para componentes bancários"]},
+      "klever":{"title":"Desenvolvedora Frontend","period":"dez. 2020 - abr. 2021","location":"São Paulo, Brasil","description":"Contribuição para uma carteira cripto mobile de grande escala em React Native e construção de sistemas administrativos internos em Vue.js, com testes unitários em Jest e RTL.","responsibilities":["Contribuição no desenvolvimento de carteira cripto em React Native","Construção de sistemas administrativos internos com Vue.js","Implementação de testes unitários com Jest e RTL","Manutenção dos padrões de qualidade e desempenho do código"],"achievements":["Contribuição para carteira cripto de grande escala com milhões em transações","Desenvolvimento de sistemas administrativos para apoiar operações da carteira","Manutenção da qualidade com cobertura abrangente de testes"]},
+      "soulphia":{"title":"Desenvolvedora Frontend","period":"nov. 2019 - dez. 2020","location":"Nova York, EUA","description":"Liderança da refatoração da base de código para estabelecer padrões modernos de desenvolvimento e design totalmente responsivo. Implementação de componentes de interface conforme requisitos rigorosos para uma plataforma educacional.","responsibilities":["Liderança da refatoração da base de código para padrões modernos","Estabelecimento de design totalmente responsivo em toda a plataforma","Implementação de componentes de interface conforme requisitos rigorosos de design","Mentoria de desenvolvedores juniores em boas práticas"],"achievements":["Refatoração da base de código, melhorando a manutenção em 50%","Implementação de design totalmente responsivo em todas as plataformas","Estabelecimento de padrões adotados por toda a equipe frontend"]},
+      "anatel":{"title":"Trainee de Desenvolvimento Web","period":"jan. 2018 - maio 2019","location":"Natal, Brasil","description":"Desenvolvimento de uma ferramenta analítica web para análise de gráficos de radiofrequência, apoiando o monitoramento de telecomunicações. Automação de processos administrativos por meio de um sistema especializado de e-mail.","responsibilities":["Desenvolvimento de ferramenta web analítica para análise de gráficos de radiofrequência","Automação de processos administrativos por meio de sistema de e-mail","Produção de relatórios técnicos a partir do monitoramento de telecomunicações","Garantia de conformidade regulatória nos relatórios e no monitoramento"],"achievements":["Construção de ferramenta analítica que aumentou a eficiência do monitoramento em 40%","Automação de mais de 20 processos administrativos","Manutenção de 100% de conformidade regulatória nos relatórios técnicos"]}
+    }},
+    "career":{"title":"Evolução da carreira","description":"Uma jornada contínua de crescimento e aprendizado","stages":[{"title":"Trainee de Desenvolvimento Web","description":"Início da carreira na Anatel"},{"title":"Desenvolvedora Frontend","description":"Evolução para aplicações web complexas"},{"title":"Desenvolvedora Mobile","description":"Expansão para o ecossistema React Native"},{"title":"Desenvolvedora Full Stack","description":"Atuação em frontend e backend"},{"title":"Engenheira de IA","description":"Entrega de soluções com IA para produção"}]},
+    "skills":{"title":"Habilidades e tecnologias","description":"Um conjunto completo de ferramentas desenvolvido em mais de 5 anos entregando software","categories":{"frontend":"Frontend","backend":"Backend","ai":"IA e Machine Learning","devops":"DevOps e Cloud","testing":"Testes e Qualidade","state":"Gerenciamento de Estado","security":"Banking e Segurança","methodologies":"Metodologias"}},
+    "values":{"items":{"learning":{"title":"Aprendizado Contínuo","description":"Evolução constante das habilidades e exploração de novas tecnologias para permanecer na vanguarda da inovação."},"excellence":{"title":"Excelência Técnica","description":"Entrega de código limpo, sustentável e pronto para produção, com testes e documentação completos."},"problemSolving":{"title":"Resolução de Problemas","description":"Transformação de requisitos complexos em soluções escaláveis que geram valor real para o negócio."},"security":{"title":"Segurança em Primeiro Lugar","description":"Construção de sistemas com segurança no centro, dos fluxos de frontend às arquiteturas de backend."},"collaboration":{"title":"Colaboração em Equipe","description":"Integração entre disciplinas e fortalecimento de comunidades inclusivas por meio de mentoria e compartilhamento de conhecimento."},"production":{"title":"Entrega em Produção","description":"Motivação para entregar soluções e funcionalidades baseadas em IA que gerem impacto real no mercado."}}},
+    "stats":{"items":{"experience":"Anos de Experiência","companies":"Grandes Empresas","technologies":"Tecnologias","community":"Anos de Liderança Comunitária"}},
+    "education":{"item":{"course":"Bacharelado em Ciência e Tecnologia","degree":"Ênfase em Computação Aplicada","period":"2014 - 2023","highlights":["Foco de pesquisa: M-NFT (Mirror Novelty Fashion Trade)","Especialização em Computação Aplicada","Base em princípios modernos da ciência da computação"]},"qualifications":{"portuguese":"Português (Nativo)","english":"Inglês (Avançado)","workPermit":"Elegível ao Critical Skills Work Permit (Irlanda)"}},
+    "achievements":{"items":{"community":{"category":"Liderança Comunitária","title":"Google Developer Groups e Embaixadora Women Techmakers","description":"Organização de eventos de tecnologia e mentoria de desenvolvedores em 2023, 2024 e 2025, promovendo diversidade e inclusão no setor de tecnologia.","date":"mar. 2022 - Atual"},"speaking":{"category":"Palestras","title":"Organizadora de Eventos de Tecnologia","description":"Facilitação de eventos de tecnologia, compartilhando conhecimento com a comunidade de desenvolvedores e promovendo ambientes colaborativos de aprendizado.","date":"2023 - 2025"},"research":{"category":"Pesquisa","title":"Foco de Pesquisa: M-NFT","description":"Pesquisa acadêmica sobre Mirror Novelty Fashion Trade durante o bacharelado, contribuindo para conceitos de tecnologia emergentes.","date":"2014 - 2023"},"ai":{"category":"Conquista Técnica","title":"Sistemas de IA em Produção","description":"Entrega bem-sucedida de soluções baseadas em IA para produção, com pipelines RAG, integração com LangChain e implantação com MLflow na MAD.","date":"2025 - Atual"}},"tags":{"leadership":"Liderança","mentorship":"Mentoria","diversity":"Diversidade","speaking":"Palestras","events":"Eventos","community":"Comunidade","research":"Pesquisa","innovation":"Inovação","academic":"Acadêmico","ai":"IA/ML","production":"Produção","engineering":"Engenharia"}}
+    },
   "contact": {
     "title": "Contato",
     "form": {
